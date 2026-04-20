@@ -1,0 +1,29 @@
+html body {
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.bg {
+    background: radial-gradient(circle, #DAF9DE 0%, #CFECF3 100%);
+}
+
+.bg-button{
+    border: 0;
+    background-color: #0ABAB5 !important;
+}
+
+.page-btn-outline{
+    border: 1px solid #01a7a2 !important;
+    color: #006e6a !important;
+
+}
+.page-btn{
+    border: 0;
+    color: #fff !important;
+    background-color: #0ABAB5 !important;
+}
+.users-bg{
+    background-color: #0ABAB5;
+}
+.color{
+    color: #006763;
+}
